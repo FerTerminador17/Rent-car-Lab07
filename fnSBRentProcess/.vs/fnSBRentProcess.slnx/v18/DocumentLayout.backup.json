@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|c:\\temp\\dio\\lab\\functions\\fnsbrentprocess\\fnsbrentprocess\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|solutionrelative:fnsbrentprocess\\local.settings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|c:\\temp\\dio\\lab\\functions\\fnsbrentprocess\\fnsbrentprocess\\rentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|solutionrelative:fnsbrentprocess\\rentmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|c:\\temp\\dio\\lab\\functions\\fnsbrentprocess\\fnsbrentprocess\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|solutionrelative:fnsbrentprocess\\function1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|c:\\temp\\dio\\lab\\functions\\fnsbrentprocess\\fnsbrentprocess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94DD18DC-7F27-26B6-7A36-75FDC793D977}|fnSBRentProcess\\fnSBRentProcess.csproj|solutionrelative:fnsbrentprocess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\Program.cs",
+              "RelativeDocumentMoniker": "fnSBRentProcess\\Program.cs",
+              "ToolTip": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\Program.cs",
+              "RelativeToolTip": "fnSBRentProcess\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:19:01.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RentModel.cs",
+              "DocumentMoniker": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\RentModel.cs",
+              "RelativeDocumentMoniker": "fnSBRentProcess\\RentModel.cs",
+              "ToolTip": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\RentModel.cs",
+              "RelativeToolTip": "fnSBRentProcess\\RentModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T17:04:37.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "local.settings.json",
+              "DocumentMoniker": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\local.settings.json",
+              "RelativeDocumentMoniker": "fnSBRentProcess\\local.settings.json",
+              "ToolTip": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\local.settings.json",
+              "RelativeToolTip": "fnSBRentProcess\\local.settings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T01:16:35.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Function1.cs",
+              "DocumentMoniker": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\Function1.cs",
+              "RelativeDocumentMoniker": "fnSBRentProcess\\Function1.cs",
+              "ToolTip": "C:\\temp\\DIO\\LAB\\functions\\fnSBRentProcess\\fnSBRentProcess\\Function1.cs",
+              "RelativeToolTip": "fnSBRentProcess\\Function1.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAqwGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T01:13:56.735Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

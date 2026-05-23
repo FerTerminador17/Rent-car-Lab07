@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>RentACar — Sistema de Locação</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Rent<span>A</span>Car</div>
+    <div class="badge">⚡ Azure Powered</div>
+  </header>
+
+  <section class="hero">
+    <h1>
+      <em>Alugue</em><br/>
+      <span class="outline">seu veículo</span>
+    </h1>
+    <p>Sistema integrado com Azure Service Bus, SQL Database e notificação por e-mail em tempo real.</p>
+  </section>
+
+  <main class="main">
+
+    <!-- FORM -->
+    <div class="form-card">
+      <h2>Nova Locação</h2>
+      <p class="subtitle">Preencha os dados para processar seu aluguel</p>
+
+      <form id="rentForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nome Completo</label>
+            <input type="text" id="nome" placeholder="João da Silva" required />
+          </div>
+          <div class="form-group">
+            <label>E-mail</label>
+            <input type="email" id="email" placeholder="joao@gmail.com" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Modelo do Veículo</label>
+            <input type="text" id="modelo" placeholder="Toyota Supra" required />
+          </div>
+          <div class="form-group">
+            <label>Ano</label>
+            <input type="number" id="ano" placeholder="2023" min="1990" max="2026" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Tempo de Aluguel</label>
+          <select id="tempoAluguel" required>
+            <option value="" disabled selected>Selecione o período</option>
+            <option value="1 dia">1 dia</option>
+            <option value="2 dias">2 dias</option>
+            <option value="3 dias">3 dias</option>
+            <option value="1 semana">1 semana</option>
+            <option value="2 semanas">2 semanas</option>
+            <option value="1 mês">1 mês</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn" id="submitBtn">
+          <span class="btn-text">🚗 Enviar Locação</span>
+          <div class="spinner"></div>
+        </button>
+
+        <div class="toast" id="toast"></div>
+      </form>
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <div class="car-visual">
+        <div class="car-icon">🚗</div>
+        <p>Seu pedido será processado automaticamente via <strong>Azure Service Bus</strong> e você receberá uma confirmação por e-mail.</p>
+      </div>
+
+      <div class="status-card">
+        <h3>Status dos Serviços</h3>
+        <div class="status-item">
+          <span class="status-label">BFF API</span>
+          <span class="status-value"><div class="status-dot"></div> Online</span>
+        </div>
+        <div class="status-item">
+          <span class="status-label">Service Bus</span>
+          <span class="status-value"><div class="status-dot"></div> Online</span>
+        </div>
+        <div class="status-item">
+          <span class="status-label">SQL Database</span>
+          <span class="status-value"><div class="status-dot"></div> Online</span>
+        </div>
+        <div class="status-item">
+          <span class="status-label">Notificação Email</span>
+          <span class="status-value"><div class="status-dot"></div> Online</span>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <h3>Como Funciona</h3>
+        <div class="flow-item">
+          <div class="flow-num">1</div>
+          <div class="flow-text"><strong>Formulário</strong> — Você preenche os dados do aluguel</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">2</div>
+          <div class="flow-text"><strong>Service Bus</strong> — Os dados vão para a fila de processamento</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">3</div>
+          <div class="flow-text"><strong>Azure Function</strong> — Processa e salva no SQL Database</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">4</div>
+          <div class="flow-text"><strong>Pagamento</strong> — Status aprovado, reprovado ou em análise</div>
+        </div>
+        <div class="flow-item">
+          <div class="flow-num">5</div>
+          <div class="flow-text"><strong>E-mail</strong> — Confirmação enviada automaticamente</div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    Desenvolvido com ❤️ — <span>Azure Labs</span> — LAB07
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
